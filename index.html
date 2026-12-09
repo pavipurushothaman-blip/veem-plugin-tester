@@ -10,8 +10,8 @@
 </head>
 <body>
   <header><div class="veem">veem</div><div class="line"></div><div><h1>Sandbox Plugin Tester</h1><p>Launch Veem Bank, Card, or Payee plugins with a customer session.</p></div></header>
-  <main id="testerApp"><div class="tester-layout">
-    <section class="veem-tester-panel veem-tester-session-panel">
+  <main id="testerApp"><div class="tester-layout" style="display:flex!important;flex-flow:row nowrap!important;gap:22px!important;align-items:flex-start!important">
+    <section class="veem-tester-panel veem-tester-session-panel" style="flex:0 0 330px!important;width:330px!important">
       <h2>Customer session</h2><p class="sub">Your three credentials are automatically saved in this browser and restored after a reload.</p>
       <label for="accountId">Account ID</label><input id="accountId" placeholder="e.g. 973226" autocomplete="off" />
       <label for="sessionSecret">Session secret</label><div class="secret"><input id="sessionSecret" type="password" placeholder="Paste customer session secret" autocomplete="off" /><button type="button" id="toggleSecret" title="Show or hide">◉</button></div>
@@ -20,7 +20,7 @@
       <div class="result-actions" style="justify-content:flex-start;margin-top:18px"><button type="button" class="outline" id="clearSaved">Clear saved credentials</button></div>
       <div class="notice">Use a Sandbox customer's <strong>accountId</strong> and <strong>sessionSecret</strong>. The credentials are stored only in this browser's local storage. Do not enter a production secret or partner token.</div>
     </section>
-    <section class="veem-tester-panel veem-tester-plugin-panel">
+    <section class="veem-tester-panel veem-tester-plugin-panel" style="display:block!important;flex:1 1 auto!important;min-width:0!important">
       <div class="preview-head"><div><h2 id="pluginTitle">Bank plugin</h2><p class="sub">Select the plugin you want to test, then load it below.</p></div><span id="status">Ready</span></div>
       <div class="plugin-buttons"><button class="active" data-plugin="bank">Collect bank info</button><button class="secondary" data-plugin="card">Collect card info</button><button class="secondary" data-plugin="payee">Collect payee info</button></div>
       <div id="payeeOptions" class="payee-options"><h2 style="font-size:16px">Payee details</h2><p class="sub">Needed only for the Payee Plugin.</p><label for="payeeEmail">Payee email</label><input id="payeeEmail" type="email" placeholder="recipient@example.com" /><label for="claimLink">Claim link</label><input id="claimLink" placeholder="https://api.veem.com/api/c/..." /></div>
